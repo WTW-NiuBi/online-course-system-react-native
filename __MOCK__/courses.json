@@ -1,0 +1,42 @@
+[
+  {
+    "id": "course-001",
+    "title": "创意美术·秋季提升营",
+    "subject": "美术",
+    "teacher": "安琪拉",
+    "campus": "望京校区",
+    "duration": "12 课时 · 90 分钟/课",
+    "price": 2680,
+    "currency": "CNY",
+    "tags": ["8-10 岁", "基础提升", "晚间班"],
+    "status": "enrolling",
+    "banner": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "course-002",
+    "title": "探索编程·Scratch 进阶",
+    "subject": "编程",
+    "teacher": "Jack",
+    "campus": "中关村校区",
+    "duration": "16 课时 · 120 分钟/课",
+    "price": 3680,
+    "currency": "CNY",
+    "tags": ["10-12 岁", "项目制", "周末上午"],
+    "status": "in_progress",
+    "banner": "https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "course-003",
+    "title": "少儿街舞·舞台表现特训营",
+    "subject": "街舞",
+    "teacher": "Kiko",
+    "campus": "五棵松校区",
+    "duration": "10 课时 · 60 分钟/课",
+    "price": 1980,
+    "currency": "CNY",
+    "tags": ["7-9 岁", "体能协调", "晚间班"],
+    "status": "sold_out",
+    "banner": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80"
+  }
+]
+

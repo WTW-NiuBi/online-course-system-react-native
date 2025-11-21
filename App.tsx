@@ -1,29 +1,26 @@
-import { StatusBar, Text, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-} from 'react-native-safe-area-context';
-import { useStyles } from './styles';
-import { Detail } from './src/components/Detail';
+import React from 'react';
+import { StatusBar, useColorScheme } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { NavigationContainer } from '@react-navigation/native';
+import { AppNavigator } from '@navigation/AppNavigator';
+import { ThemeProvider, darkTheme, lightTheme } from '@theme/index';
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
+  const scheme = useColorScheme() === 'dark' ? 'dark' : 'light';
+  const navigationTheme = scheme === 'dark' ? darkTheme.navigation : lightTheme.navigation;
 
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
-  );
-}
-
-function AppContent() {
-  const styles = useStyles();
-
-  return (
-    <View style={styles.container}>
-      <Text>111</Text>
-      <Detail />
-    </View>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <SafeAreaProvider>
+        <ThemeProvider scheme={scheme}>
+          <NavigationContainer theme={navigationTheme}>
+            <StatusBar barStyle={scheme === 'dark' ? 'light-content' : 'dark-content'} />
+            <AppNavigator />
+          </NavigationContainer>
+        </ThemeProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }
 

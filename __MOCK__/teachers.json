@@ -1,0 +1,27 @@
+[
+  {
+    "id": "teacher-001",
+    "name": "安琪拉",
+    "subject": "美术",
+    "rating": 4.9,
+    "campus": ["望京校区", "三里屯校区"],
+    "description": "伦敦艺术大学视觉传达硕士，擅长儿童创意启发课程。"
+  },
+  {
+    "id": "teacher-002",
+    "name": "Jack",
+    "subject": "编程",
+    "rating": 4.7,
+    "campus": ["中关村校区"],
+    "description": "前字节跳动资深工程师，Scratch & Python 讲师。"
+  },
+  {
+    "id": "teacher-003",
+    "name": "Kiko",
+    "subject": "街舞",
+    "rating": 4.8,
+    "campus": ["五棵松校区", "望京校区"],
+    "description": "舞林大会全国季军，擅长舞台表现力训练。"
+  }
+]
+

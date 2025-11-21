@@ -1,0 +1,33 @@
+[
+  {
+    "id": "slot-001",
+    "date": "2025-11-22",
+    "start": "09:00",
+    "end": "11:00",
+    "courseId": "course-002",
+    "teacherId": "teacher-002",
+    "capacity": 12,
+    "booked": 10
+  },
+  {
+    "id": "slot-002",
+    "date": "2025-11-23",
+    "start": "18:30",
+    "end": "20:00",
+    "courseId": "course-001",
+    "teacherId": "teacher-001",
+    "capacity": 16,
+    "booked": 15
+  },
+  {
+    "id": "slot-003",
+    "date": "2025-11-25",
+    "start": "19:00",
+    "end": "20:00",
+    "courseId": "course-003",
+    "teacherId": "teacher-003",
+    "capacity": 18,
+    "booked": 18
+  }
+]
+
